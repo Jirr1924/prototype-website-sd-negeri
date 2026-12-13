@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Prototype website SD Negeri Cahaya Ilmu — data dummy. Ramah, aktif, terbuka, dan terpercaya.">
+<link rel="icon" href="data:,">
+<title>SD Negeri Cahaya Ilmu — Prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="proto-strip"><b>Prototype</b> — nama, foto, dan data di halaman ini masih <b>dummy</b>, siap diganti data asli sekolah.</div>
+
+<header>
+  <div class="wrap header-in">
+    <a class="brand" href="#beranda" aria-label="SD Negeri Cahaya Ilmu — Beranda">
+      <svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#14713c"/><circle cx="24" cy="15" r="5.5" fill="#f6b81f"/><path d="M10 36c4.5-2.6 9.3-2.6 14 .4 4.7-3 9.5-3 14-.4V24c-4.5-2.6-9.3-2.6-14 .4-4.7-3-9.5-3-14-.4z" fill="#fff"/><path d="M24 24.4V36.4" stroke="#14713c" stroke-width="2"/></svg>
+      <span><span class="name">SD Negeri Cahaya Ilmu</span><br><span class="sub">Desa Sukamaju · NPSN 00000000</span></span>
+    </a>
+    <nav class="desktop" aria-label="Navigasi utama">
+      <a href="#profil">Profil</a><a href="#program">Program</a><a href="#guru">Guru &amp; Staf</a>
+      <a href="#kegiatan">Kegiatan</a><a href="#galeri">Galeri</a><a href="#kontak">Kontak</a>
+    </nav>
+    <a class="btn btn-yellow header-cta" href="#ppdb">PPDB / SPMB</a>
+    <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+    </button>
+  </div>
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Menu">
+    <a href="#beranda">Beranda</a><a href="#profil">Profil Sekolah</a><a href="#program">Program</a>
+    <a href="#guru">Guru &amp; Staf</a><a href="#kegiatan">Kegiatan &amp; Berita</a>
+    <a href="#galeri">Galeri</a><a href="#kontak">Kontak</a>
+    <a class="btn btn-yellow" href="#ppdb">Info PPDB / SPMB</a>
+  </nav>
+</header>
+
+<main>
+<!-- HERO -->
+<div class="hero" id="beranda">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="badge">🌱 Sekolah negeri yang sedang bertumbuh</span>
+      <h1>Tumbuh Cerdas, <span class="hl">Berkarakter</span>, dan Percaya Diri</h1>
+      <p class="lead">Selamat datang di SD Negeri Cahaya Ilmu. Kami mendampingi setiap anak belajar dengan gembira, dekat dengan guru, dan terbiasa berbuat baik — di lingkungan yang aman dan terbuka bagi orang tua.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-yellow" href="#ppdb">Info PPDB / SPMB</a>
+        <a class="btn btn-ghost" href="#profil">Kenali Sekolah Kami</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="assets/hero-kelas.jpg" alt="Siswa SD berseragam merah putih antusias mengangkat tangan di kelas" fetchpriority="high">
+      <div class="hero-chip"><span class="dot"></span> Kelas aktif, anak berani bertanya dan berpendapat</div>
+    </div>
+  </div>
+</div>
+
+<div class="stats">
+  <div class="wrap stats-in">
+    <div class="stat"><b>142</b><span>Siswa aktif</span></div>
+    <div class="stat"><b>6</b><span>Rombongan belajar</span></div>
+    <div class="stat"><b>8</b><span>Guru &amp; staf</span></div>
+    <div class="stat"><b>6</b><span>Ruang kelas</span></div>
+  </div>
+</div>
+
+<!-- PENGUMUMAN -->
+<section id="pengumuman" class="section-tight-top">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">Pengumuman &amp; Agenda</span>
+      <h2>Info terbaru untuk orang tua</h2>
+      <p>Pengumuman resmi sekolah kami sampaikan di sini agar mudah dicek dari HP, kapan saja.</p>
+    </div>
+    <div class="announce">
+      <article class="ann-card rv">
+        <div class="ann-date"><b>15</b><span>Des</span></div>
+        <div><span class="tag">Pengumuman</span>
+          <h3>Pembagian rapor semester ganjil</h3>
+          <p>Orang tua/wali diharapkan hadir pukul 08.00 WITA di kelas masing-masing. Bawa buku rapor anak.</p></div>
+      </article>
+      <article class="ann-card rv">
+        <div class="ann-date"><b>22</b><span>Des</span></div>
+        <div><span class="tag">Agenda</span>
+          <h3>Libur semester &amp; tahun baru</h3>
+          <p>Kegiatan belajar mengajar diliburkan. Masuk kembali sesuai kalender pendidikan kabupaten.</p></div>
+      </article>
+      <article class="ann-card rv">
+        <div class="ann-date"><b>05</b><span>Jan</span></div>
+        <div><span class="tag">PPDB</span>
+          <h3>Pendataan calon siswa kelas 1</h3>
+          <p>Orang tua yang anaknya berusia 6–7 tahun dapat mulai bertanya ke sekolah. Jadwal resmi menunggu dinas.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- KEUNGGULAN -->
+<section class="alt" id="keunggulan">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">Kenapa di Sini</span>
+      <h2>Kecil, dekat, dan sungguh-sungguh</h2>
+      <p>Kami belum besar — dan itu kekuatan kami. Setiap anak dikenal namanya, setiap orang tua mudah bertemu guru.</p>
+    </div>
+    <div class="values">
+      <div class="value rv">
+        <div class="ic ic-green"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3.2 8.4-7 10-3.8-1.6-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3>Lingkungan aman</h3><p>Gerbang terjaga, area bermain terpantau guru piket, dan anak dijemput sesuai daftar penjemput.</p>
+      </div>
+      <div class="value rv">
+        <div class="ic ic-yellow"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg></div>
+        <h3>Guru dekat dengan anak</h3><p>Kelas tidak terlalu padat, sehingga guru mengenal karakter, kesulitan, dan kemajuan tiap anak.</p>
+      </div>
+      <div class="value rv">
+        <div class="ic ic-red"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7.5-4.6-9.8-9C.6 8.9 2.4 5 6 5c2.2 0 3.6 1.2 6 3.4C14.4 6.2 15.8 5 18 5c3.6 0 5.4 3.9 3.8 7-2.3 4.4-9.8 9-9.8 9z"/></svg></div>
+        <h3>Pembiasaan karakter</h3><p>Berdoa, antre, piket kelas, dan berkata sopan dilatih setiap hari, bukan hanya di pelajaran.</p>
+      </div>
+      <div class="value rv">
+        <div class="ic ic-blue"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.6A8.5 8.5 0 1 1 21 11.5z"/></svg></div>
+        <h3>Terbuka untuk orang tua</h3><p>Info sekolah, jadwal, dan perkembangan anak mudah ditanyakan langsung maupun lewat WhatsApp.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SAMBUTAN -->
+<section id="sambutan">
+  <div class="wrap split">
+    <img class="photo rv" src="assets/guru-mengajar.jpg" alt="Guru mengajar di depan kelas, siswa mengangkat tangan" loading="lazy">
+    <div class="rv">
+      <span class="eyebrow">Sambutan Kepala Sekolah</span>
+      <h2 class="h2-sambutan">Assalamu'alaikum, Bapak/Ibu</h2>
+      <p class="quote">“Sekolah kami memang masih bertumbuh. Fasilitas kami sederhana, tetapi semangat guru-guru kami tidak. Kami ingin setiap anak pulang dengan cerita baik: berani mencoba, senang membaca, dan hormat kepada orang tua serta gurunya.”</p>
+      <p class="text-muted">Website ini kami buat agar Bapak/Ibu mudah memperoleh informasi resmi sekolah — pengumuman, kegiatan, dan pendaftaran — tanpa harus datang jauh-jauh. Terima kasih atas kepercayaan Bapak/Ibu.</p>
+      <div class="person">
+        <div class="avatar bg-green">SW</div>
+        <div><b>Siti Wahyuni, S.Pd.</b><span>Kepala SD Negeri Cahaya Ilmu</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROFIL -->
+<section class="alt" id="profil">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">Profil Sekolah</span>
+      <h2>Visi, misi, dan tujuan kami</h2>
+    </div>
+    <div class="visi rv">
+      <span class="eyebrow">Visi</span>
+      <p>Terwujudnya peserta didik yang beriman, cerdas, berkarakter, dan peduli lingkungan.</p>
+    </div>
+    <div class="misi">
+      <div class="card rv">
+        <h3>Misi</h3>
+        <ul class="checklist">
+          <li><span class="ck">✓</span> Menyelenggarakan pembelajaran yang aktif, menyenangkan, dan berpusat pada anak.</li>
+          <li><span class="ck">✓</span> Membiasakan ibadah, kedisiplinan, dan perilaku sopan dalam keseharian sekolah.</li>
+          <li><span class="ck">✓</span> Menguatkan literasi dan numerasi dasar sebagai fondasi belajar anak.</li>
+          <li><span class="ck">✓</span> Menjalin kerja sama yang terbuka dengan orang tua dan masyarakat sekitar.</li>
+        </ul>
+      </div>
+      <div class="card rv">
+        <h3>Identitas singkat</h3>
+        <ul class="checklist">
+          <li><span class="ck">✓</span> <span><b>Status:</b> Negeri · Akreditasi B</span></li>
+          <li><span class="ck">✓</span> <span><b>Kurikulum:</b> Kurikulum Merdeka</span></li>
+          <li><span class="ck">✓</span> <span><b>Jam belajar:</b> Senin–Sabtu, 07.00–12.30 WITA</span></li>
+          <li><span class="ck">✓</span> <span><b>Alamat:</b> Jl. Pendidikan No. 1, Desa Sukamaju</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAM -->
+<section id="program">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">Program Pembelajaran</span>
+      <h2>Belajar sesuai tahap usia anak</h2>
+      <p>Enam tahun di SD kami bagi dalam tiga fase, supaya anak tidak dibebani sebelum waktunya.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Fase pembelajaran">
+      <button class="tab" role="tab" aria-selected="true" data-panel="fase-a">Kelas 1–2 · Fase A</button>
+      <button class="tab" role="tab" aria-selected="false" data-panel="fase-b">Kelas 3–4 · Fase B</button>
+      <button class="tab" role="tab" aria-selected="false" data-panel="fase-c">Kelas 5–6 · Fase C</button>
+    </div>
+    <div class="panel active" id="fase-a" role="tabpanel">
+      <h3>Fondasi yang menyenangkan</h3>
+      <p>Anak belajar sambil bermain: mengenal huruf dan angka, berani berbicara di depan kelas, dan mandiri mengurus tas serta alat tulisnya sendiri.</p>
+      <div class="chips"><span class="chip">Membaca &amp; menulis permulaan</span><span class="chip">Berhitung dasar</span><span class="chip">Motorik &amp; gerak</span><span class="chip">Kemandirian</span></div>
+    </div>
+    <div class="panel" id="fase-b" role="tabpanel">
+      <h3>Mulai berpikir dan bekerja sama</h3>
+      <p>Anak membaca untuk memahami, menyelesaikan soal cerita sederhana, dan belajar bekerja dalam kelompok kecil dengan tugas yang jelas.</p>
+      <div class="chips"><span class="chip">Literasi &amp; numerasi</span><span class="chip">IPAS pengamatan lingkungan</span><span class="chip">Kerja kelompok</span><span class="chip">Pramuka Siaga</span></div>
+    </div>
+    <div class="panel" id="fase-c" role="tabpanel">
+      <h3>Siap melangkah ke SMP</h3>
+      <p>Anak dilatih presentasi, mengerjakan proyek sederhana, dan bertanggung jawab sebagai kakak kelas — termasuk menjadi petugas upacara dan pengurus kelas.</p>
+      <div class="chips"><span class="chip">Proyek &amp; presentasi</span><span class="chip">Persiapan asesmen</span><span class="chip">Kepemimpinan kelas</span><span class="chip">Pramuka Penggalang</span></div>
+    </div>
+
+    <div class="programs">
+      <div class="prog rv">
+        <div class="ic ic-green"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></div>
+        <div><h3>Literasi pagi 15 menit</h3><p>Membaca buku cerita sebelum pelajaran dimulai, bergiliran di kelas dan perpustakaan.</p></div>
+      </div>
+      <div class="prog rv">
+        <div class="ic ic-yellow"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+        <div><h3>Pembiasaan pagi</h3><p>Berdoa, menyanyikan lagu wajib, dan senam ringan agar anak segar memulai hari.</p></div>
+      </div>
+      <div class="prog rv">
+        <div class="ic ic-red"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg></div>
+        <div><h3>Ekstrakurikuler</h3><p>Pramuka, seni tari daerah, olahraga, dan hafalan surat pendek — sesuai minat anak.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GURU -->
+<section class="alt" id="guru">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">Guru &amp; Staf</span>
+      <h2>Orang-orang yang mendampingi anak</h2>
+      <p>Nama dan foto di bawah ini masih dummy — nanti diganti data guru asli beserta fotonya.</p>
+    </div>
+    <div class="teachers">
+      <div class="teacher rv"><div class="avatar bg-green">SW</div><b>Siti Wahyuni, S.Pd.</b><span>Kepala Sekolah</span></div>
+      <div class="teacher rv"><div class="avatar bg-red">RA</div><b>Ratna Anggraini, S.Pd.</b><span>Guru Kelas 1</span></div>
+      <div class="teacher rv"><div class="avatar bg-blue">BP</div><b>Budi Prasetyo, S.Pd.</b><span>Guru Kelas 2</span></div>
+      <div class="teacher rv"><div class="avatar bg-gold-dark">DM</div><b>Dewi Maharani, S.Pd.</b><span>Guru Kelas 3</span></div>
+      <div class="teacher rv"><div class="avatar bg-purple">AH</div><b>Ahmad Hidayat, S.Pd.</b><span>Guru Kelas 4</span></div>
+      <div class="teacher rv"><div class="avatar bg-teal">NS</div><b>Nur Salma, S.Pd.</b><span>Guru Kelas 5</span></div>
+      <div class="teacher rv"><div class="avatar bg-brown">FR</div><b>Fajar Ramadhan, S.Pd.</b><span>Guru Kelas 6</span></div>
+      <div class="teacher rv"><div class="avatar bg-olive">LK</div><b>Lilis Kurnia, S.Pd.I</b><span>Guru PAI &amp; Operator</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- KEGIATAN -->
+<section id="kegiatan">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">Kegiatan &amp; Berita</span>
+      <h2>Kabar dari halaman sekolah</h2>
+    </div>
+    <div class="news">
+      <article class="news-card rv">
+        <img src="assets/upacara.jpg" alt="Petugas upacara mengibarkan bendera merah putih di halaman sekolah" loading="lazy">
+        <div class="news-body"><time>Senin, 7 Desember 2026</time>
+          <h3>Upacara Senin: kelas 5 bertugas pertama kali</h3>
+          <p>Pengibar bendera dari kelas 5 tampil percaya diri. Kepala sekolah berpesan tentang kejujuran.</p></div>
+      </article>
+      <article class="news-card rv">
+        <img src="assets/perpustakaan.jpg" alt="Siswa membaca buku bersama di perpustakaan sekolah" loading="lazy">
+        <div class="news-body"><time>Rabu, 2 Desember 2026</time>
+          <h3>Pojok baca baru di perpustakaan</h3>
+          <p>Karpet dan rak rendah baru membuat anak betah membaca. Buku sumbangan orang tua mulai dipinjamkan.</p></div>
+      </article>
+      <article class="news-card rv">
+        <img src="assets/suasana-kelas.jpg" alt="Suasana kelas yang ceria bersama guru" loading="lazy">
+        <div class="news-body"><time>Jumat, 27 November 2026</time>
+          <h3>Kelas 3 belajar sambil bermain peran</h3>
+          <p>Materi jual-beli dipraktikkan dengan uang mainan. Anak belajar berhitung dan berani berbicara.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- GALERI + FASILITAS -->
+<section class="alt" id="galeri">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">Galeri</span>
+      <h2>Kehidupan sehari-hari di sekolah</h2>
+      <p>Ketuk foto untuk melihat lebih besar.</p>
+    </div>
+    <div class="gallery">
+      <button class="rv" data-caption="Antusias menjawab pertanyaan guru di kelas"><img src="assets/hero-kelas.jpg" alt="Siswa antusias di kelas" loading="lazy"></button>
+      <button class="rv" data-caption="Upacara bendera setiap Senin pagi"><img src="assets/upacara.jpg" alt="Upacara bendera di halaman sekolah" loading="lazy"></button>
+      <button class="rv" data-caption="Membaca bersama di perpustakaan"><img src="assets/perpustakaan.jpg" alt="Siswa membaca di perpustakaan" loading="lazy"></button>
+      <button class="rv" data-caption="Belajar bersama guru kelas"><img src="assets/guru-mengajar.jpg" alt="Guru mengajar di kelas" loading="lazy"></button>
+      <button class="rv" data-caption="Suasana kelas yang ceria"><img src="assets/suasana-kelas.jpg" alt="Suasana kelas" loading="lazy"></button>
+      <button class="rv" data-caption="Fokus mengerjakan tugas"><img src="assets/belajar.jpg" alt="Siswa fokus belajar" loading="lazy"></button>
+    </div>
+
+    <div class="sec-head rv mt-52">
+      <span class="eyebrow">Sarana &amp; Prasarana</span>
+      <h2>Fasilitas apa adanya</h2>
+      <p>Yang kami tampilkan adalah yang benar-benar ada dan dipakai anak setiap hari.</p>
+    </div>
+    <div class="facil">
+      <div class="rv"><span class="ic">🏫</span>6 ruang kelas</div>
+      <div class="rv"><span class="ic">📚</span>Perpustakaan</div>
+      <div class="rv"><span class="ic">⚽</span>Lapangan upacara &amp; olahraga</div>
+      <div class="rv"><span class="ic">🕌</span>Mushola</div>
+      <div class="rv"><span class="ic">🩺</span>Ruang UKS</div>
+      <div class="rv"><span class="ic">🥗</span>Kantin sehat</div>
+      <div class="rv"><span class="ic">🌳</span>Taman &amp; kebun sekolah</div>
+      <div class="rv"><span class="ic">🚻</span>Toilet siswa &amp; guru</div>
+    </div>
+  </div>
+</section>
+
+<!-- PPDB -->
+<section class="ppdb" id="ppdb">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">PPDB / SPMB</span>
+      <h2>Pendaftaran siswa baru kelas 1</h2>
+      <p>Alurnya sederhana. Bapak/Ibu tidak perlu bingung — panitia siap membantu di sekolah maupun lewat WhatsApp.</p>
+    </div>
+    <div class="steps">
+      <div class="step rv"><div class="no">1</div><h3>Cek usia anak</h3><p>Anak berusia 6 tahun per 1 Juli tahun pendaftaran. Usia 5,5 tahun dapat dipertimbangkan dengan rekomendasi.</p></div>
+      <div class="step rv"><div class="no">2</div><h3>Siapkan dokumen</h3><p>Fotokopi KK, akta kelahiran, dan KTP orang tua. Bawa aslinya untuk ditunjukkan ke panitia.</p></div>
+      <div class="step rv"><div class="no">3</div><h3>Daftar ke sekolah</h3><p>Datang pada jadwal pendaftaran atau hubungi panitia lewat WhatsApp untuk dibantu pengisiannya.</p></div>
+      <div class="step rv"><div class="no">4</div><h3>Pengumuman &amp; daftar ulang</h3><p>Hasil diumumkan di papan pengumuman dan website ini. Lakukan daftar ulang sesuai jadwal.</p></div>
+    </div>
+    <div class="ppdb-grid">
+      <div class="ppdb-card rv">
+        <h3>Dokumen yang disiapkan</h3>
+        <ul class="checklist">
+          <li><span class="ck">✓</span> Fotokopi Kartu Keluarga (KK) — 1 lembar</li>
+          <li><span class="ck">✓</span> Fotokopi akta kelahiran anak — 1 lembar</li>
+          <li><span class="ck">✓</span> Fotokopi KTP kedua orang tua/wali — 1 lembar</li>
+          <li><span class="ck">✓</span> Pas foto anak 3×4 — 2 lembar</li>
+          <li><span class="ck">✓</span> Ijazah TK/RA bila ada (tidak wajib)</li>
+        </ul>
+      </div>
+      <div class="ppdb-note rv">
+        <h3>Jadwal resmi menyusul</h3>
+        <p>Tanggal pendaftaran mengikuti petunjuk Dinas Pendidikan kabupaten. Begitu jadwal resmi terbit, akan kami umumkan di halaman ini dan papan pengumuman sekolah. Sementara itu, Bapak/Ibu boleh bertanya dulu.</p>
+        <button class="btn btn-wa" data-wa>Tanya Panitia via WhatsApp</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">Tanya Jawab</span>
+      <h2>Yang sering ditanyakan orang tua</h2>
+    </div>
+    <details class="rv"><summary>Apakah ada biaya pendaftaran?</summary>
+      <div class="faq-body">Pendaftaran di SD Negeri tidak dipungut biaya. Kebutuhan seragam dan alat tulis disiapkan orang tua; sekolah membantu informasi tempat pembelian yang terjangkau.</div></details>
+    <details class="rv"><summary>Anak saya belum bisa membaca, boleh daftar?</summary>
+      <div class="faq-body">Boleh. Membaca dan menulis diajarkan dari dasar di kelas 1. Syarat utama adalah usia dan kesiapan anak mengikuti kegiatan sekolah.</div></details>
+    <details class="rv"><summary>Bagaimana sistem penjemputan anak?</summary>
+      <div class="faq-body">Anak hanya boleh pulang bersama orang tua/wali atau penjemput yang terdaftar. Bila berganti penjemput, orang tua wajib memberi tahu wali kelas.</div></details>
+    <details class="rv"><summary>Bolehkah orang tua berkunjung melihat sekolah?</summary>
+      <div class="faq-body">Sangat boleh. Datanglah pada jam layanan Senin–Sabtu pukul 07.00–12.30 WITA, atau buat janji dulu lewat WhatsApp agar bisa didampingi guru piket.</div></details>
+  </div>
+</section>
+
+<!-- KONTAK -->
+<section class="alt" id="kontak">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">Kontak</span>
+      <h2>Hubungi kami</h2>
+      <p>Alamat dan nomor di bawah ini masih dummy untuk prototype.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card rv"><h3>Alamat</h3><p>Jl. Pendidikan No. 1, Desa Sukamaju,<br>Kec. Sukamaju, Kab. Contoh</p></div>
+      <div class="contact-card rv"><h3>Jam layanan</h3><p>Senin–Sabtu<br>07.00–12.30 WITA</p></div>
+      <div class="contact-card rv"><h3>WhatsApp &amp; email</h3>
+        <p class="mb-14">0812-3456-7890 (dummy)<br>sdn.cahayailmu@contoh.sch.id</p>
+        <button class="btn btn-wa" data-wa>Chat WhatsApp</button></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="name">SD Negeri Cahaya Ilmu</div>
+        <p>Tumbuh Cerdas, Berkarakter, dan Percaya Diri.<br>Jl. Pendidikan No. 1, Desa Sukamaju.</p>
+      </div>
+      <div><h4>Jelajahi</h4>
+        <nav><a href="#profil">Profil Sekolah</a><a href="#program">Program</a><a href="#guru">Guru &amp; Staf</a><a href="#galeri">Galeri</a></nav></div>
+      <div><h4>Informasi</h4>
+        <nav><a href="#pengumuman">Pengumuman</a><a href="#ppdb">PPDB / SPMB</a><a href="#faq">Tanya Jawab</a><a href="#kontak">Kontak</a></nav></div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 SD Negeri Cahaya Ilmu</span>
+      <span>Prototype — seluruh data masih dummy.</span>
+    </div>
+  </div>
+</footer>
+
+<nav class="bottombar" aria-label="Aksi cepat">
+  <a class="bb-ppdb" href="#ppdb">PPDB</a>
+  <button class="bb-wa" data-wa>WhatsApp</button>
+  <a class="bb-kontak" href="#kontak">Kontak</a>
+</nav>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Foto galeri">
+  <button class="lb-close" id="lbClose" aria-label="Tutup">✕</button>
+  <figure><img id="lbImg" alt="Foto galeri sekolah"><figcaption id="lbCap"></figcaption></figure>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="./script.js"></script>
+</body>
+</html>
