@@ -10,11 +10,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=2">
 </head>
 <body>
 
-<div class="proto-strip">Identitas, visi-misi, statistik, ekstrakurikuler, data guru, dan kontak sudah memakai <b>data asli sekolah</b> — foto, pengumuman, dan berita masih <b>contoh</b>, menunggu data asli.</div>
+<div class="proto-strip">Identitas, data guru, foto, dan dokumentasi kegiatan sudah memakai <b>data &amp; foto asli sekolah</b> — pengumuman dan teks sambutan masih <b>contoh</b>.</div>
 
 <header>
   <div class="wrap header-in">
@@ -24,7 +24,7 @@
     </a>
     <nav class="desktop" aria-label="Navigasi utama">
       <a href="#profil">Profil</a><a href="#program">Program</a><a href="#guru">Guru &amp; Staf</a>
-      <a href="#kegiatan">Kegiatan</a><a href="#galeri">Galeri</a><a href="#kontak">Kontak</a>
+      <a href="#dokumentasi">Dokumentasi</a><a href="#kontak">Kontak</a>
     </nav>
     <a class="btn btn-orange header-cta" href="#ppdb">PPDB / SPMB</a>
     <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false">
@@ -33,13 +33,13 @@
   </div>
   <nav class="mobile-menu" id="mobileMenu" aria-label="Menu">
     <a href="#beranda">Beranda</a><a href="#profil">Profil Sekolah</a><a href="#program">Program &amp; Ekstrakurikuler</a>
-    <a href="#guru">Guru &amp; Staf</a><a href="#kegiatan">Kegiatan &amp; Berita</a>
+    <a href="#guru">Guru &amp; Staf</a><a href="#dokumentasi">Dokumentasi Kegiatan</a><a href="#kegiatan">Kegiatan &amp; Berita</a>
     <a href="#galeri">Galeri</a><a href="#kontak">Kontak</a>
     <a class="btn btn-orange" href="#ppdb">Info PPDB / SPMB</a>
   </nav>
 </header>
 
-<main>
+<main id="pageHome">
 <!-- HERO -->
 <div class="hero" id="beranda">
   <div class="wrap hero-grid">
@@ -53,7 +53,7 @@
       </div>
     </div>
     <div class="hero-photo">
-      <img src="assets/hero-kelas.jpg" alt="Siswa SD berseragam merah putih antusias mengangkat tangan di kelas" fetchpriority="high">
+      <img src="assets/foto/17-foto-grup-guru-siswa.jpg" alt="Guru dan siswa SD Negeri 1 Sakra berfoto bersama dengan gembira di halaman sekolah" fetchpriority="high">
       <div class="hero-chip"><span class="dot"></span> 416 siswa · 16 rombel · 28 guru &amp; staf</div>
     </div>
   </div>
@@ -131,7 +131,7 @@
 <!-- SAMBUTAN -->
 <section id="sambutan">
   <div class="wrap split">
-    <img class="photo rv" src="assets/guru-mengajar.jpg" alt="Guru mengajar di depan kelas, siswa mengangkat tangan" loading="lazy">
+    <img class="photo rv" src="assets/foto/20-grup-guru-batik.jpg" alt="Guru-guru SD Negeri 1 Sakra berfoto bersama di halaman sekolah" loading="lazy">
     <div class="rv">
       <span class="eyebrow">Sambutan Kepala Sekolah</span>
       <h2 class="h2-sambutan">Assalamu'alaikum, Bapak/Ibu</h2>
@@ -326,28 +326,29 @@
     <div class="sec-head rv">
       <span class="eyebrow">Kegiatan &amp; Berita</span>
       <h2>Kabar dari halaman sekolah</h2>
-      <p><em>Berita di bawah masih contoh tampilan — akan diganti kabar kegiatan asli sekolah.</em></p>
+      <p>Kegiatan dan prestasi terbaru SD Negeri 1 Sakra, didokumentasikan langsung oleh sekolah.</p>
     </div>
     <div class="news">
       <article class="news-card rv">
-        <img src="assets/upacara.jpg" alt="Petugas upacara mengibarkan bendera merah putih di halaman sekolah" loading="lazy">
-        <div class="news-body"><time>Senin, 7 Desember 2026</time>
-          <h3>Upacara Senin: kelas 5 bertugas pertama kali</h3>
-          <p>Pengibar bendera dari kelas 5 tampil percaya diri. Kepala sekolah berpesan tentang kejujuran.</p></div>
+        <img src="assets/foto/10-penghargaan-dinas-dekat.jpg" alt="Siswa berprestasi memegang piala dan piagam penghargaan" loading="lazy">
+        <div class="news-body"><span class="tag">Prestasi</span>
+          <h3>Berprestasi di Ajang FLS3N 2026</h3>
+          <p>Baiq Ratih Shahia Labibah meraih Juara 1 Menggambar Bercerita dan Ammar Fa’iq Abqori Juara 2 Menyanyi Solo pada FLS3N 2026.</p></div>
       </article>
       <article class="news-card rv">
-        <img src="assets/perpustakaan.jpg" alt="Siswa membaca buku bersama di perpustakaan sekolah" loading="lazy">
-        <div class="news-body"><time>Rabu, 2 Desember 2026</time>
-          <h3>Pojok baca baru di perpustakaan</h3>
-          <p>Karpet dan rak rendah baru membuat anak betah membaca. Buku sumbangan orang tua mulai dipinjamkan.</p></div>
+        <img src="assets/foto/07-guru-arahan-class-meeting.jpg" alt="Guru memberi arahan kepada siswa sebelum class meeting" loading="lazy">
+        <div class="news-body"><span class="tag">Kegiatan Sekolah</span>
+          <h3>Class Meeting Penuh Semangat</h3>
+          <p>Seluruh siswa berkumpul di halaman mengikuti class meeting — ajang kebersamaan dan sportivitas antar kelas.</p></div>
       </article>
       <article class="news-card rv">
-        <img src="assets/suasana-kelas.jpg" alt="Suasana kelas yang ceria bersama guru" loading="lazy">
-        <div class="news-body"><time>Jumat, 27 November 2026</time>
-          <h3>Kelas 3 belajar sambil bermain peran</h3>
-          <p>Materi jual-beli dipraktikkan dengan uang mainan. Anak belajar berhitung dan berani berbicara.</p></div>
+        <img src="assets/foto/53-drumband-batik-merah.jpg" alt="Anggota drum band berbatik merah tampil di halaman sekolah" loading="lazy">
+        <div class="news-body"><span class="tag">Seni &amp; Ekstrakurikuler</span>
+          <h3>Drum Band Batik Merah Tampil</h3>
+          <p>Anggota drum band tampil kompak berbatik merah, salah satu ekstrakurikuler kebanggaan sekolah.</p></div>
       </article>
     </div>
+    <div class="center-cta rv"><a class="btn btn-red" href="#dokumentasi">Lihat Semua Dokumentasi Kegiatan</a></div>
   </div>
 </section>
 
@@ -357,16 +358,17 @@
     <div class="sec-head rv">
       <span class="eyebrow">Galeri</span>
       <h2>Kehidupan sehari-hari di sekolah</h2>
-      <p>Ketuk foto untuk melihat lebih besar. <em>(Foto masih contoh — akan diganti foto asli sekolah.)</em></p>
+      <p>Ketuk foto untuk melihat lebih besar. Foto lengkap beserta keterangannya ada di halaman Dokumentasi Kegiatan.</p>
     </div>
     <div class="gallery">
-      <button class="rv" data-caption="Antusias menjawab pertanyaan guru di kelas"><img src="assets/hero-kelas.jpg" alt="Siswa antusias di kelas" loading="lazy"></button>
-      <button class="rv" data-caption="Upacara bendera setiap Senin pagi"><img src="assets/upacara.jpg" alt="Upacara bendera di halaman sekolah" loading="lazy"></button>
-      <button class="rv" data-caption="Membaca bersama di perpustakaan"><img src="assets/perpustakaan.jpg" alt="Siswa membaca di perpustakaan" loading="lazy"></button>
-      <button class="rv" data-caption="Belajar bersama guru kelas"><img src="assets/guru-mengajar.jpg" alt="Guru mengajar di kelas" loading="lazy"></button>
-      <button class="rv" data-caption="Suasana kelas yang ceria"><img src="assets/suasana-kelas.jpg" alt="Suasana kelas" loading="lazy"></button>
-      <button class="rv" data-caption="Fokus mengerjakan tugas"><img src="assets/belajar.jpg" alt="Siswa fokus belajar" loading="lazy"></button>
+      <button class="rv" data-caption="Belajar dengan layar interaktif di ruang kelas"><img src="assets/foto/02-kelas-smart-tv-belajar.jpg" alt="Siswa belajar dengan layar interaktif" loading="lazy"></button>
+      <button class="rv" data-caption="Upacara bendera di halaman sekolah"><img src="assets/foto/23-upacara-halaman-luas.jpg" alt="Upacara bendera di halaman sekolah" loading="lazy"></button>
+      <button class="rv" data-caption="Penampilan tari tradisional berkebaya"><img src="assets/foto/37-tari-tradisional-kebaya.jpg" alt="Anak-anak menari tari tradisional" loading="lazy"></button>
+      <button class="rv" data-caption="Pramuka putri berbaris mengikuti kegiatan kepanduan"><img src="assets/foto/43-pramuka-putri-berbaris.jpg" alt="Pramuka putri berbaris" loading="lazy"></button>
+      <button class="rv" data-caption="Shalat berjamaah seluruh siswa di halaman sekolah"><img src="assets/foto/44-shalat-berjamaah-atas.jpg" alt="Shalat berjamaah di halaman sekolah" loading="lazy"></button>
+      <button class="rv" data-caption="Tim sepak bola sekolah di lapangan"><img src="assets/foto/15-tim-sepak-bola.jpg" alt="Tim sepak bola sekolah" loading="lazy"></button>
     </div>
+    <div class="center-cta rv"><a class="btn btn-navy" href="#dokumentasi">Buka Halaman Dokumentasi (56 Foto)</a></div>
   </div>
 </section>
 
@@ -441,6 +443,278 @@
 </section>
 </main>
 
+<main id="dokumentasi" hidden>
+  <div class="dok-hero">
+    <div class="wrap">
+      <a class="dok-back" href="#beranda">← Kembali ke Beranda</a>
+      <span class="eyebrow">Dokumentasi Kegiatan</span>
+      <h1>Kabar &amp; Dokumentasi SD Negeri 1 Sakra</h1>
+      <p>Foto-foto asli kegiatan sekolah kami — prestasi, upacara, pengajian, seni, pramuka, drum band, sampai suasana belajar di kelas. Ketuk foto untuk melihat lebih besar.</p>
+    </div>
+  </div>
+  <section class="dok-section">
+    <div class="wrap">
+      <article class="dok-feature">
+        <button type="button" class="dok-photo dok-feature-photo" data-caption="Poster Prestasi FLS3N 2026 — Baiq Ratih Shahia Labibah Juara 1 Menggambar Bercerita dan Ammar Fa’iq Abqori Juara 2 Menyanyi Solo." aria-label="Perbesar poster prestasi FLS3N 2026">
+          <img src="assets/foto/09-poster-fls3n-2026.jpg" alt="Poster SDN 1 Sakra berprestasi di ajang FLS3N tahun 2026">
+        </button>
+        <div class="dok-feature-body">
+          <span class="tag">Berita Utama · Prestasi</span>
+          <h2>SDN 1 Sakra Berprestasi di Ajang FLS3N 2026</h2>
+          <p>Alhamdulillah, dua siswa SD Negeri 1 Sakra meraih juara pada Festival Lomba Seni dan Sastra Siswa Nasional (FLS3N) tahun 2026. <b>Baiq Ratih Shahia Labibah</b> meraih <b>Juara 1 Menggambar Bercerita</b>, dan <b>Ammar Fa’iq Abqori</b> meraih <b>Juara 2 Menyanyi Solo</b>.</p>
+          <p>Prestasi ini menjadi bukti semangat <b>Berprestasi</b> dalam visi B3M sekolah. Terus berkarya, menginspirasi, dan mengharumkan nama sekolah.</p>
+          <div class="dok-feature-thumbs">
+            <button type="button" class="dok-photo" data-caption="Penerimaan hadiah dan penghargaan Dinas Pendidikan dan Kebudayaan Kabupaten Lombok Timur." aria-label="Perbesar foto penerimaan penghargaan"><img src="assets/foto/10-penghargaan-dinas-dekat.jpg" alt="Siswa berprestasi memegang piala dan piagam" loading="lazy"></button>
+            <button type="button" class="dok-photo" data-caption="Foto bersama para penerima penghargaan dengan guru pendamping." aria-label="Perbesar foto bersama penerima penghargaan"><img src="assets/foto/11-penghargaan-dinas-grup.jpg" alt="Foto bersama penerima penghargaan" loading="lazy"></button>
+          </div>
+        </div>
+      </article>
+
+      <div class="dok-tools">
+        <div class="staff-filters" role="group" aria-label="Saring dokumentasi berdasarkan kategori">
+        <button type="button" class="filter-chip dok-chip" data-dok-filter="semua" aria-pressed="true">Semua (56)</button>
+        <button type="button" class="filter-chip dok-chip" data-dok-filter="prestasi" aria-pressed="false">Prestasi (3)</button>
+        <button type="button" class="filter-chip dok-chip" data-dok-filter="kegiatan" aria-pressed="false">Kegiatan Sekolah (11)</button>
+        <button type="button" class="filter-chip dok-chip" data-dok-filter="seni" aria-pressed="false">Seni & Ekstrakurikuler (9)</button>
+        <button type="button" class="filter-chip dok-chip" data-dok-filter="keagamaan" aria-pressed="false">Keagamaan (8)</button>
+        <button type="button" class="filter-chip dok-chip" data-dok-filter="upacara" aria-pressed="false">Upacara (13)</button>
+        <button type="button" class="filter-chip dok-chip" data-dok-filter="kelas" aria-pressed="false">Kelas & Belajar (7)</button>
+        <button type="button" class="filter-chip dok-chip" data-dok-filter="lingkungan" aria-pressed="false">Lingkungan & Kebersamaan (5)</button>
+        </div>
+        <p class="staff-count" id="dokCount" aria-live="polite">Menampilkan 56 foto dokumentasi</p>
+      </div>
+
+      <div class="dok-grid" id="dokGrid">
+      <article class="dok-card" data-cat="prestasi">
+        <button type="button" class="dok-photo" data-caption="Poster Prestasi FLS3N 2026 — Baiq Ratih Shahia Labibah meraih Juara 1 Menggambar Bercerita dan Ammar Fa’iq Abqori meraih Juara 2 Menyanyi Solo pada Festival Lomba Seni dan Sastra Siswa Nasional (FLS3N) 2026." aria-label="Perbesar foto: Poster Prestasi FLS3N 2026"><img src="assets/foto/09-poster-fls3n-2026.jpg" alt="Poster Prestasi FLS3N 2026" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Prestasi</span><h3>Poster Prestasi FLS3N 2026</h3><p>Baiq Ratih Shahia Labibah meraih Juara 1 Menggambar Bercerita dan Ammar Fa’iq Abqori meraih Juara 2 Menyanyi Solo pada Festival Lomba Seni dan Sastra Siswa Nasional (FLS3N) 2026.</p></div>
+      </article>
+      <article class="dok-card" data-cat="prestasi">
+        <button type="button" class="dok-photo" data-caption="Penerimaan Hadiah dan Penghargaan — Siswa berprestasi memegang piala dan piagam pada acara penerimaan hadiah dan penghargaan Dinas Pendidikan dan Kebudayaan Kabupaten Lombok Timur." aria-label="Perbesar foto: Penerimaan Hadiah dan Penghargaan"><img src="assets/foto/10-penghargaan-dinas-dekat.jpg" alt="Penerimaan Hadiah dan Penghargaan" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Prestasi</span><h3>Penerimaan Hadiah dan Penghargaan</h3><p>Siswa berprestasi memegang piala dan piagam pada acara penerimaan hadiah dan penghargaan Dinas Pendidikan dan Kebudayaan Kabupaten Lombok Timur.</p></div>
+      </article>
+      <article class="dok-card" data-cat="prestasi">
+        <button type="button" class="dok-photo" data-caption="Foto Bersama Penerima Penghargaan — Para penerima penghargaan berfoto bersama guru pendamping di depan latar acara penerimaan hadiah dan penghargaan." aria-label="Perbesar foto: Foto Bersama Penerima Penghargaan"><img src="assets/foto/11-penghargaan-dinas-grup.jpg" alt="Foto Bersama Penerima Penghargaan" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Prestasi</span><h3>Foto Bersama Penerima Penghargaan</h3><p>Para penerima penghargaan berfoto bersama guru pendamping di depan latar acara penerimaan hadiah dan penghargaan.</p></div>
+      </article>
+      <article class="dok-card" data-cat="kegiatan">
+        <button type="button" class="dok-photo" data-caption="Class Meeting di Halaman Sekolah — Suasana class meeting dilihat dari lantai atas — siswa berkumpul di halaman luas di antara gedung-gedung kelas." aria-label="Perbesar foto: Class Meeting di Halaman Sekolah"><img src="assets/foto/03-class-meeting-halaman-atas.jpg" alt="Class Meeting di Halaman Sekolah" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Kegiatan Sekolah</span><h3>Class Meeting di Halaman Sekolah</h3><p>Suasana class meeting dilihat dari lantai atas — siswa berkumpul di halaman luas di antara gedung-gedung kelas.</p></div>
+      </article>
+      <article class="dok-card" data-cat="kegiatan">
+        <button type="button" class="dok-photo" data-caption="Siswa Berkumpul untuk Class Meeting — Siswa berbaris dan berkumpul di halaman menghadap gedung sekolah pada kegiatan class meeting." aria-label="Perbesar foto: Siswa Berkumpul untuk Class Meeting"><img src="assets/foto/04-class-meeting-siswa-banner.jpg" alt="Siswa Berkumpul untuk Class Meeting" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Kegiatan Sekolah</span><h3>Siswa Berkumpul untuk Class Meeting</h3><p>Siswa berbaris dan berkumpul di halaman menghadap gedung sekolah pada kegiatan class meeting.</p></div>
+      </article>
+      <article class="dok-card" data-cat="kegiatan">
+        <button type="button" class="dok-photo" data-caption="Gedung Sekolah saat Class Meeting — Halaman dan gedung dua lantai SD Negeri 1 Sakra pada hari kegiatan class meeting." aria-label="Perbesar foto: Gedung Sekolah saat Class Meeting"><img src="assets/foto/05-class-meeting-gedung-banner.jpg" alt="Gedung Sekolah saat Class Meeting" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Kegiatan Sekolah</span><h3>Gedung Sekolah saat Class Meeting</h3><p>Halaman dan gedung dua lantai SD Negeri 1 Sakra pada hari kegiatan class meeting.</p></div>
+      </article>
+      <article class="dok-card" data-cat="kegiatan">
+        <button type="button" class="dok-photo" data-caption="Duduk Berbaris di Halaman — Siswi duduk berbaris rapi di halaman sekolah mengikuti kegiatan bersama di pagi yang cerah." aria-label="Perbesar foto: Duduk Berbaris di Halaman"><img src="assets/foto/06-siswi-duduk-halaman.jpg" alt="Duduk Berbaris di Halaman" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Kegiatan Sekolah</span><h3>Duduk Berbaris di Halaman</h3><p>Siswi duduk berbaris rapi di halaman sekolah mengikuti kegiatan bersama di pagi yang cerah.</p></div>
+      </article>
+      <article class="dok-card" data-cat="kegiatan">
+        <button type="button" class="dok-photo" data-caption="Arahan Guru sebelum Kegiatan — Guru memberikan arahan kepada seluruh siswa yang duduk di halaman sebelum kegiatan class meeting dimulai." aria-label="Perbesar foto: Arahan Guru sebelum Kegiatan"><img src="assets/foto/07-guru-arahan-class-meeting.jpg" alt="Arahan Guru sebelum Kegiatan" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Kegiatan Sekolah</span><h3>Arahan Guru sebelum Kegiatan</h3><p>Guru memberikan arahan kepada seluruh siswa yang duduk di halaman sebelum kegiatan class meeting dimulai.</p></div>
+      </article>
+      <article class="dok-card" data-cat="kegiatan">
+        <button type="button" class="dok-photo" data-caption="Istirahat di Koridor Kelas — Siswi duduk santai di koridor depan kelas saat jam istirahat." aria-label="Perbesar foto: Istirahat di Koridor Kelas"><img src="assets/foto/14-siswi-koridor.jpg" alt="Istirahat di Koridor Kelas" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Kegiatan Sekolah</span><h3>Istirahat di Koridor Kelas</h3><p>Siswi duduk santai di koridor depan kelas saat jam istirahat.</p></div>
+      </article>
+      <article class="dok-card" data-cat="kegiatan">
+        <button type="button" class="dok-photo" data-caption="Berkumpul di Halaman Sekolah — Seluruh siswa duduk di halaman mendengarkan arahan guru di depan gedung sekolah." aria-label="Perbesar foto: Berkumpul di Halaman Sekolah"><img src="assets/foto/19-siswa-duduk-halaman-hitam.jpg" alt="Berkumpul di Halaman Sekolah" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Kegiatan Sekolah</span><h3>Berkumpul di Halaman Sekolah</h3><p>Seluruh siswa duduk di halaman mendengarkan arahan guru di depan gedung sekolah.</p></div>
+      </article>
+      <article class="dok-card" data-cat="kegiatan">
+        <button type="button" class="dok-photo" data-caption="Guru dalam Sebuah Kegiatan — Guru-guru berjaket kuning berfoto bersama saat mengikuti kegiatan di luar sekolah." aria-label="Perbesar foto: Guru dalam Sebuah Kegiatan"><img src="assets/foto/34-guru-jaket-kuning-acara.jpg" alt="Guru dalam Sebuah Kegiatan" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Kegiatan Sekolah</span><h3>Guru dalam Sebuah Kegiatan</h3><p>Guru-guru berjaket kuning berfoto bersama saat mengikuti kegiatan di luar sekolah.</p></div>
+      </article>
+      <article class="dok-card" data-cat="kegiatan">
+        <button type="button" class="dok-photo" data-caption="Jalan Sehat — Peserta jalan sehat memadati jalan di pagi hari, diikuti siswa, guru, dan warga sekitar." aria-label="Perbesar foto: Jalan Sehat"><img src="assets/foto/35-jalan-sehat-start-finish.jpg" alt="Jalan Sehat" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Kegiatan Sekolah</span><h3>Jalan Sehat</h3><p>Peserta jalan sehat memadati jalan di pagi hari, diikuti siswa, guru, dan warga sekitar.</p></div>
+      </article>
+      <article class="dok-card" data-cat="kegiatan">
+        <button type="button" class="dok-photo" data-caption="Bermain di Halaman saat Istirahat — Siswa bermain dan bercengkerama di halaman sekolah pada jam istirahat." aria-label="Perbesar foto: Bermain di Halaman saat Istirahat"><img src="assets/foto/49-halaman-siswa-istirahat.jpg" alt="Bermain di Halaman saat Istirahat" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Kegiatan Sekolah</span><h3>Bermain di Halaman saat Istirahat</h3><p>Siswa bermain dan bercengkerama di halaman sekolah pada jam istirahat.</p></div>
+      </article>
+      <article class="dok-card" data-cat="kegiatan">
+        <button type="button" class="dok-photo" data-caption="Foto Bersama Satu Kelas — Siswa berfoto bersama guru di depan kelas dengan penuh keceriaan." aria-label="Perbesar foto: Foto Bersama Satu Kelas"><img src="assets/foto/51-foto-grup-kelas-guru.jpg" alt="Foto Bersama Satu Kelas" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Kegiatan Sekolah</span><h3>Foto Bersama Satu Kelas</h3><p>Siswa berfoto bersama guru di depan kelas dengan penuh keceriaan.</p></div>
+      </article>
+      <article class="dok-card" data-cat="seni">
+        <button type="button" class="dok-photo" data-caption="Tim Sepak Bola Sekolah — Tim sepak bola siswa berkumpul di lapangan rumput sebelum bertanding." aria-label="Perbesar foto: Tim Sepak Bola Sekolah"><img src="assets/foto/15-tim-sepak-bola.jpg" alt="Tim Sepak Bola Sekolah" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Seni & Ekstrakurikuler</span><h3>Tim Sepak Bola Sekolah</h3><p>Tim sepak bola siswa berkumpul di lapangan rumput sebelum bertanding.</p></div>
+      </article>
+      <article class="dok-card" data-cat="seni">
+        <button type="button" class="dok-photo" data-caption="Makan Bersama Anak Pramuka — Anggota pramuka duduk lesehan makan bersama di koridor setelah kegiatan." aria-label="Perbesar foto: Makan Bersama Anak Pramuka"><img src="assets/foto/29-makan-bersama-pramuka.jpg" alt="Makan Bersama Anak Pramuka" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Seni & Ekstrakurikuler</span><h3>Makan Bersama Anak Pramuka</h3><p>Anggota pramuka duduk lesehan makan bersama di koridor setelah kegiatan.</p></div>
+      </article>
+      <article class="dok-card" data-cat="seni">
+        <button type="button" class="dok-photo" data-caption="Penampilan Tari Kostum Hitam — Siswi berkostum hitam menampilkan tarian di halaman, disaksikan teman-teman yang duduk melingkar." aria-label="Perbesar foto: Penampilan Tari Kostum Hitam"><img src="assets/foto/36-tari-kostum-hitam.jpg" alt="Penampilan Tari Kostum Hitam" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Seni & Ekstrakurikuler</span><h3>Penampilan Tari Kostum Hitam</h3><p>Siswi berkostum hitam menampilkan tarian di halaman, disaksikan teman-teman yang duduk melingkar.</p></div>
+      </article>
+      <article class="dok-card" data-cat="seni">
+        <button type="button" class="dok-photo" data-caption="Tari Tradisional Berkebaya — Anak-anak menari dengan kebaya dan kain batik dalam penampilan tari tradisional di halaman sekolah." aria-label="Perbesar foto: Tari Tradisional Berkebaya"><img src="assets/foto/37-tari-tradisional-kebaya.jpg" alt="Tari Tradisional Berkebaya" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Seni & Ekstrakurikuler</span><h3>Tari Tradisional Berkebaya</h3><p>Anak-anak menari dengan kebaya dan kain batik dalam penampilan tari tradisional di halaman sekolah.</p></div>
+      </article>
+      <article class="dok-card" data-cat="seni">
+        <button type="button" class="dok-photo" data-caption="Tari Lingkaran Batik Merah — Penari berbatik merah tampil di tengah lingkaran penonton yang memenuhi halaman sekolah." aria-label="Perbesar foto: Tari Lingkaran Batik Merah"><img src="assets/foto/38-tari-lingkaran-batik-merah.jpg" alt="Tari Lingkaran Batik Merah" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Seni & Ekstrakurikuler</span><h3>Tari Lingkaran Batik Merah</h3><p>Penari berbatik merah tampil di tengah lingkaran penonton yang memenuhi halaman sekolah.</p></div>
+      </article>
+      <article class="dok-card" data-cat="seni">
+        <button type="button" class="dok-photo" data-caption="Salam Pembuka Tari — Penari berbatik merah memberikan salam pembuka sebelum memulai penampilan tari." aria-label="Perbesar foto: Salam Pembuka Tari"><img src="assets/foto/39-tari-salam-batik-merah.jpg" alt="Salam Pembuka Tari" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Seni & Ekstrakurikuler</span><h3>Salam Pembuka Tari</h3><p>Penari berbatik merah memberikan salam pembuka sebelum memulai penampilan tari.</p></div>
+      </article>
+      <article class="dok-card" data-cat="seni">
+        <button type="button" class="dok-photo" data-caption="Penampilan Tari di Halaman Sekolah — Penampilan tari disaksikan siswa yang duduk melingkar memenuhi halaman sekolah." aria-label="Perbesar foto: Penampilan Tari di Halaman Sekolah"><img src="assets/foto/40-tari-lingkaran-kostum-hitam.jpg" alt="Penampilan Tari di Halaman Sekolah" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Seni & Ekstrakurikuler</span><h3>Penampilan Tari di Halaman Sekolah</h3><p>Penampilan tari disaksikan siswa yang duduk melingkar memenuhi halaman sekolah.</p></div>
+      </article>
+      <article class="dok-card" data-cat="seni">
+        <button type="button" class="dok-photo" data-caption="Pramuka Putri Berbaris — Anggota pramuka putri berseragam cokelat berbaris rapi mengikuti kegiatan kepanduan." aria-label="Perbesar foto: Pramuka Putri Berbaris"><img src="assets/foto/43-pramuka-putri-berbaris.jpg" alt="Pramuka Putri Berbaris" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Seni & Ekstrakurikuler</span><h3>Pramuka Putri Berbaris</h3><p>Anggota pramuka putri berseragam cokelat berbaris rapi mengikuti kegiatan kepanduan.</p></div>
+      </article>
+      <article class="dok-card" data-cat="seni">
+        <button type="button" class="dok-photo" data-caption="Drum Band Batik Merah — Anggota drum band berbatik merah tampil memainkan alat musik di halaman sekolah." aria-label="Perbesar foto: Drum Band Batik Merah"><img src="assets/foto/53-drumband-batik-merah.jpg" alt="Drum Band Batik Merah" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Seni & Ekstrakurikuler</span><h3>Drum Band Batik Merah</h3><p>Anggota drum band berbatik merah tampil memainkan alat musik di halaman sekolah.</p></div>
+      </article>
+      <article class="dok-card" data-cat="keagamaan">
+        <button type="button" class="dok-photo" data-caption="Pengajian di Halaman Sekolah — Siswa duduk di atas tikar hijau mengikuti pengajian bersama di halaman sekolah." aria-label="Perbesar foto: Pengajian di Halaman Sekolah"><img src="assets/foto/30-pengajian-speaker.jpg" alt="Pengajian di Halaman Sekolah" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Keagamaan</span><h3>Pengajian di Halaman Sekolah</h3><p>Siswa duduk di atas tikar hijau mengikuti pengajian bersama di halaman sekolah.</p></div>
+      </article>
+      <article class="dok-card" data-cat="keagamaan">
+        <button type="button" class="dok-photo" data-caption="Pengajian Bersama Seluruh Siswa — Ratusan siswa mengikuti pengajian bersama di halaman, di depan gedung kelas beratap merah." aria-label="Perbesar foto: Pengajian Bersama Seluruh Siswa"><img src="assets/foto/31-pengajian-halaman-gedung.jpg" alt="Pengajian Bersama Seluruh Siswa" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Keagamaan</span><h3>Pengajian Bersama Seluruh Siswa</h3><p>Ratusan siswa mengikuti pengajian bersama di halaman, di depan gedung kelas beratap merah.</p></div>
+      </article>
+      <article class="dok-card" data-cat="keagamaan">
+        <button type="button" class="dok-photo" data-caption="Siswa Putra Mengikuti Pengajian — Barisan siswa putra duduk rapi mendengarkan pengajian di halaman sekolah." aria-label="Perbesar foto: Siswa Putra Mengikuti Pengajian"><img src="assets/foto/32-pengajian-siswa-putra.jpg" alt="Siswa Putra Mengikuti Pengajian" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Keagamaan</span><h3>Siswa Putra Mengikuti Pengajian</h3><p>Barisan siswa putra duduk rapi mendengarkan pengajian di halaman sekolah.</p></div>
+      </article>
+      <article class="dok-card" data-cat="keagamaan">
+        <button type="button" class="dok-photo" data-caption="Pengajian di Samping Gedung Kelas — Suasana pengajian bersama dari sisi halaman sekolah pada pagi yang cerah." aria-label="Perbesar foto: Pengajian di Samping Gedung Kelas"><img src="assets/foto/33-pengajian-halaman-samping.jpg" alt="Pengajian di Samping Gedung Kelas" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Keagamaan</span><h3>Pengajian di Samping Gedung Kelas</h3><p>Suasana pengajian bersama dari sisi halaman sekolah pada pagi yang cerah.</p></div>
+      </article>
+      <article class="dok-card" data-cat="keagamaan">
+        <button type="button" class="dok-photo" data-caption="Shalat Berjamaah di Halaman — Shalat berjamaah seluruh siswa di halaman sekolah, dilihat dari lantai atas." aria-label="Perbesar foto: Shalat Berjamaah di Halaman"><img src="assets/foto/44-shalat-berjamaah-atas.jpg" alt="Shalat Berjamaah di Halaman" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Keagamaan</span><h3>Shalat Berjamaah di Halaman</h3><p>Shalat berjamaah seluruh siswa di halaman sekolah, dilihat dari lantai atas.</p></div>
+      </article>
+      <article class="dok-card" data-cat="keagamaan">
+        <button type="button" class="dok-photo" data-caption="Barisan Shalat Berjamaah — Siswa membentuk barisan shalat berjamaah di halaman dengan bendera merah putih berkibar di kejauhan." aria-label="Perbesar foto: Barisan Shalat Berjamaah"><img src="assets/foto/45-shalat-berjamaah-bendera.jpg" alt="Barisan Shalat Berjamaah" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Keagamaan</span><h3>Barisan Shalat Berjamaah</h3><p>Siswa membentuk barisan shalat berjamaah di halaman dengan bendera merah putih berkibar di kejauhan.</p></div>
+      </article>
+      <article class="dok-card" data-cat="keagamaan">
+        <button type="button" class="dok-photo" data-caption="Shalat Berjamaah Seluruh Siswa — Halaman sekolah dipenuhi barisan siswa yang shalat berjamaah bersama guru." aria-label="Perbesar foto: Shalat Berjamaah Seluruh Siswa"><img src="assets/foto/46-shalat-berjamaah-atap.jpg" alt="Shalat Berjamaah Seluruh Siswa" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Keagamaan</span><h3>Shalat Berjamaah Seluruh Siswa</h3><p>Halaman sekolah dipenuhi barisan siswa yang shalat berjamaah bersama guru.</p></div>
+      </article>
+      <article class="dok-card" data-cat="keagamaan">
+        <button type="button" class="dok-photo" data-caption="Kebersamaan dalam Ibadah — Momen shalat berjamaah yang menjadi pembiasaan nilai Beriman (B3M) di sekolah." aria-label="Perbesar foto: Kebersamaan dalam Ibadah"><img src="assets/foto/47-shalat-berjamaah-atap-2.jpg" alt="Kebersamaan dalam Ibadah" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Keagamaan</span><h3>Kebersamaan dalam Ibadah</h3><p>Momen shalat berjamaah yang menjadi pembiasaan nilai Beriman (B3M) di sekolah.</p></div>
+      </article>
+      <article class="dok-card" data-cat="upacara">
+        <button type="button" class="dok-photo" data-caption="Barisan Upacara Bendera — Barisan siswa berseragam merah putih mengikuti upacara bendera di halaman sekolah." aria-label="Perbesar foto: Barisan Upacara Bendera"><img src="assets/foto/21-upacara-siswa-belakang.jpg" alt="Barisan Upacara Bendera" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Upacara</span><h3>Barisan Upacara Bendera</h3><p>Barisan siswa berseragam merah putih mengikuti upacara bendera di halaman sekolah.</p></div>
+      </article>
+      <article class="dok-card" data-cat="upacara">
+        <button type="button" class="dok-photo" data-caption="Khidmat di Halaman Sekolah — Siswa dan guru mengikuti rangkaian upacara dengan khidmat di dekat papan nama sekolah." aria-label="Perbesar foto: Khidmat di Halaman Sekolah"><img src="assets/foto/22-guru-doa-papan-nama.jpg" alt="Khidmat di Halaman Sekolah" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Upacara</span><h3>Khidmat di Halaman Sekolah</h3><p>Siswa dan guru mengikuti rangkaian upacara dengan khidmat di dekat papan nama sekolah.</p></div>
+      </article>
+      <article class="dok-card" data-cat="upacara">
+        <button type="button" class="dok-photo" data-caption="Upacara di Halaman Sekolah — Seluruh siswa berbaris rapi mengikuti upacara bendera di halaman yang luas." aria-label="Perbesar foto: Upacara di Halaman Sekolah"><img src="assets/foto/23-upacara-halaman-luas.jpg" alt="Upacara di Halaman Sekolah" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Upacara</span><h3>Upacara di Halaman Sekolah</h3><p>Seluruh siswa berbaris rapi mengikuti upacara bendera di halaman yang luas.</p></div>
+      </article>
+      <article class="dok-card" data-cat="upacara">
+        <button type="button" class="dok-photo" data-caption="Guru Mendampingi Barisan Siswa — Guru berdiri mendampingi barisan siswa selama upacara berlangsung." aria-label="Perbesar foto: Guru Mendampingi Barisan Siswa"><img src="assets/foto/24-guru-doa-bersama-siswa.jpg" alt="Guru Mendampingi Barisan Siswa" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Upacara</span><h3>Guru Mendampingi Barisan Siswa</h3><p>Guru berdiri mendampingi barisan siswa selama upacara berlangsung.</p></div>
+      </article>
+      <article class="dok-card" data-cat="upacara">
+        <button type="button" class="dok-photo" data-caption="Hormat kepada Bendera — Siswa memberikan hormat saat bendera merah putih dikibarkan." aria-label="Perbesar foto: Hormat kepada Bendera"><img src="assets/foto/25-siswa-hormat-upacara.jpg" alt="Hormat kepada Bendera" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Upacara</span><h3>Hormat kepada Bendera</h3><p>Siswa memberikan hormat saat bendera merah putih dikibarkan.</p></div>
+      </article>
+      <article class="dok-card" data-cat="upacara">
+        <button type="button" class="dok-photo" data-caption="Pengibaran Bendera Merah Putih — Petugas mengibarkan bendera di dekat tugu Garuda di halaman sekolah." aria-label="Perbesar foto: Pengibaran Bendera Merah Putih"><img src="assets/foto/26-pengibaran-bendera-garuda.jpg" alt="Pengibaran Bendera Merah Putih" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Upacara</span><h3>Pengibaran Bendera Merah Putih</h3><p>Petugas mengibarkan bendera di dekat tugu Garuda di halaman sekolah.</p></div>
+      </article>
+      <article class="dok-card" data-cat="upacara">
+        <button type="button" class="dok-photo" data-caption="Petugas Pengibar Bendera — Petugas upacara bersiap mengibarkan bendera merah putih didampingi guru." aria-label="Perbesar foto: Petugas Pengibar Bendera"><img src="assets/foto/27-pengibaran-bendera-guru.jpg" alt="Petugas Pengibar Bendera" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Upacara</span><h3>Petugas Pengibar Bendera</h3><p>Petugas upacara bersiap mengibarkan bendera merah putih didampingi guru.</p></div>
+      </article>
+      <article class="dok-card" data-cat="upacara">
+        <button type="button" class="dok-photo" data-caption="Guru Berbaris Rapi — Guru-guru berbaris rapi di dekat papan nama sekolah selama upacara." aria-label="Perbesar foto: Guru Berbaris Rapi"><img src="assets/foto/28-guru-berbaris-papan-nama.jpg" alt="Guru Berbaris Rapi" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Upacara</span><h3>Guru Berbaris Rapi</h3><p>Guru-guru berbaris rapi di dekat papan nama sekolah selama upacara.</p></div>
+      </article>
+      <article class="dok-card" data-cat="upacara">
+        <button type="button" class="dok-photo" data-caption="Upacara dengan Batik Merah — Guru memimpin upacara sementara siswa berbatik merah berbaris di halaman." aria-label="Perbesar foto: Upacara dengan Batik Merah"><img src="assets/foto/50-upacara-guru-siswa-batik-merah.jpg" alt="Upacara dengan Batik Merah" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Upacara</span><h3>Upacara dengan Batik Merah</h3><p>Guru memimpin upacara sementara siswa berbatik merah berbaris di halaman.</p></div>
+      </article>
+      <article class="dok-card" data-cat="upacara">
+        <button type="button" class="dok-photo" data-caption="Sambutan di Depan Papan Nama — Guru menyampaikan sambutan dengan mikrofon di depan papan nama SDN 1 Sakra, didampingi guru dan siswa." aria-label="Perbesar foto: Sambutan di Depan Papan Nama"><img src="assets/foto/52-guru-mikrofon-papan-sdn1-sakra.jpg" alt="Sambutan di Depan Papan Nama" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Upacara</span><h3>Sambutan di Depan Papan Nama</h3><p>Guru menyampaikan sambutan dengan mikrofon di depan papan nama SDN 1 Sakra, didampingi guru dan siswa.</p></div>
+      </article>
+      <article class="dok-card" data-cat="upacara">
+        <button type="button" class="dok-photo" data-caption="Guru Menghormati Bendera — Guru-guru memberikan hormat kepada bendera merah putih yang berkibar di tiang bendera." aria-label="Perbesar foto: Guru Menghormati Bendera"><img src="assets/foto/54-hormat-bendera-guru.jpg" alt="Guru Menghormati Bendera" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Upacara</span><h3>Guru Menghormati Bendera</h3><p>Guru-guru memberikan hormat kepada bendera merah putih yang berkibar di tiang bendera.</p></div>
+      </article>
+      <article class="dok-card" data-cat="upacara">
+        <button type="button" class="dok-photo" data-caption="Upacara Bendera Seluruh Sekolah — Guru dan siswa mengikuti upacara bersama di halaman sekolah yang rindang." aria-label="Perbesar foto: Upacara Bendera Seluruh Sekolah"><img src="assets/foto/55-upacara-guru-siswa-luas.jpg" alt="Upacara Bendera Seluruh Sekolah" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Upacara</span><h3>Upacara Bendera Seluruh Sekolah</h3><p>Guru dan siswa mengikuti upacara bersama di halaman sekolah yang rindang.</p></div>
+      </article>
+      <article class="dok-card" data-cat="upacara">
+        <button type="button" class="dok-photo" data-caption="Barisan Siswa saat Upacara — Barisan panjang siswa berbatik merah memenuhi halaman saat upacara bendera." aria-label="Perbesar foto: Barisan Siswa saat Upacara"><img src="assets/foto/56-upacara-barisan-siswa-luas.jpg" alt="Barisan Siswa saat Upacara" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Upacara</span><h3>Barisan Siswa saat Upacara</h3><p>Barisan panjang siswa berbatik merah memenuhi halaman saat upacara bendera.</p></div>
+      </article>
+      <article class="dok-card" data-cat="kelas">
+        <button type="button" class="dok-photo" data-caption="Kelas dengan Layar Interaktif — Siswa belajar di ruang kelas dengan bantuan layar interaktif (smart TV) di depan kelas." aria-label="Perbesar foto: Kelas dengan Layar Interaktif"><img src="assets/foto/01-kelas-smart-tv-menggambar.jpg" alt="Kelas dengan Layar Interaktif" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Kelas & Belajar</span><h3>Kelas dengan Layar Interaktif</h3><p>Siswa belajar di ruang kelas dengan bantuan layar interaktif (smart TV) di depan kelas.</p></div>
+      </article>
+      <article class="dok-card" data-cat="kelas">
+        <button type="button" class="dok-photo" data-caption="Belajar dengan Media Digital — Materi pelajaran ditampilkan melalui layar digital agar lebih mudah dipahami siswa." aria-label="Perbesar foto: Belajar dengan Media Digital"><img src="assets/foto/02-kelas-smart-tv-belajar.jpg" alt="Belajar dengan Media Digital" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Kelas & Belajar</span><h3>Belajar dengan Media Digital</h3><p>Materi pelajaran ditampilkan melalui layar digital agar lebih mudah dipahami siswa.</p></div>
+      </article>
+      <article class="dok-card" data-cat="kelas">
+        <button type="button" class="dok-photo" data-caption="Menulis di Kelas — Siswa berseragam merah putih mengerjakan tugas menulis di bangku masing-masing." aria-label="Perbesar foto: Menulis di Kelas"><img src="assets/foto/08-kelas-menulis-merah-putih.jpg" alt="Menulis di Kelas" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Kelas & Belajar</span><h3>Menulis di Kelas</h3><p>Siswa berseragam merah putih mengerjakan tugas menulis di bangku masing-masing.</p></div>
+      </article>
+      <article class="dok-card" data-cat="kelas">
+        <button type="button" class="dok-photo" data-caption="Pembelajaran Berbantuan Laptop — Guru menggunakan laptop dan layar interaktif untuk menyampaikan materi kepada siswa." aria-label="Perbesar foto: Pembelajaran Berbantuan Laptop"><img src="assets/foto/12-kelas-laptop-guru.jpg" alt="Pembelajaran Berbantuan Laptop" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Kelas & Belajar</span><h3>Pembelajaran Berbantuan Laptop</h3><p>Guru menggunakan laptop dan layar interaktif untuk menyampaikan materi kepada siswa.</p></div>
+      </article>
+      <article class="dok-card" data-cat="kelas">
+        <button type="button" class="dok-photo" data-caption="Mewarnai Gambar Pahlawan — Siswa mewarnai gambar pahlawan sebagai kegiatan mengenal jasa para pahlawan bangsa." aria-label="Perbesar foto: Mewarnai Gambar Pahlawan"><img src="assets/foto/41-mewarnai-hari-pahlawan-putra.jpg" alt="Mewarnai Gambar Pahlawan" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Kelas & Belajar</span><h3>Mewarnai Gambar Pahlawan</h3><p>Siswa mewarnai gambar pahlawan sebagai kegiatan mengenal jasa para pahlawan bangsa.</p></div>
+      </article>
+      <article class="dok-card" data-cat="kelas">
+        <button type="button" class="dok-photo" data-caption="Mewarnai Gambar R.A. Kartini — Siswi mewarnai gambar R.A. Kartini dengan pensil warna di meja kelas." aria-label="Perbesar foto: Mewarnai Gambar R.A. Kartini"><img src="assets/foto/42-mewarnai-kartini-putri.jpg" alt="Mewarnai Gambar R.A. Kartini" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Kelas & Belajar</span><h3>Mewarnai Gambar R.A. Kartini</h3><p>Siswi mewarnai gambar R.A. Kartini dengan pensil warna di meja kelas.</p></div>
+      </article>
+      <article class="dok-card" data-cat="kelas">
+        <button type="button" class="dok-photo" data-caption="Ruang Kelas Kami — Ruang kelas yang bersih, terang, dan rapi tempat siswa belajar setiap hari." aria-label="Perbesar foto: Ruang Kelas Kami"><img src="assets/foto/48-ruang-kelas-kosong.jpg" alt="Ruang Kelas Kami" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Kelas & Belajar</span><h3>Ruang Kelas Kami</h3><p>Ruang kelas yang bersih, terang, dan rapi tempat siswa belajar setiap hari.</p></div>
+      </article>
+      <article class="dok-card" data-cat="lingkungan">
+        <button type="button" class="dok-photo" data-caption="Halaman dan Gedung Sekolah — Halaman luas dan gedung kelas SD Negeri 1 Sakra yang rindang oleh pepohonan." aria-label="Perbesar foto: Halaman dan Gedung Sekolah"><img src="assets/foto/13-halaman-sekolah-kosong.jpg" alt="Halaman dan Gedung Sekolah" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Lingkungan & Kebersamaan</span><h3>Halaman dan Gedung Sekolah</h3><p>Halaman luas dan gedung kelas SD Negeri 1 Sakra yang rindang oleh pepohonan.</p></div>
+      </article>
+      <article class="dok-card" data-cat="lingkungan">
+        <button type="button" class="dok-photo" data-caption="Ilustrasi Keluarga Besar Sekolah — Ilustrasi bergaya anime tentang keceriaan guru dan siswa SD Negeri 1 Sakra." aria-label="Perbesar foto: Ilustrasi Keluarga Besar Sekolah"><img src="assets/foto/16-ilustrasi-anime-grup.jpg" alt="Ilustrasi Keluarga Besar Sekolah" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Lingkungan & Kebersamaan</span><h3>Ilustrasi Keluarga Besar Sekolah</h3><p>Ilustrasi bergaya anime tentang keceriaan guru dan siswa SD Negeri 1 Sakra.</p></div>
+      </article>
+      <article class="dok-card" data-cat="lingkungan">
+        <button type="button" class="dok-photo" data-caption="Kebersamaan Guru dan Siswa — Foto bersama guru dan siswa di halaman sekolah — senyum dan semangat keluarga besar SDN 1 Sakra." aria-label="Perbesar foto: Kebersamaan Guru dan Siswa"><img src="assets/foto/17-foto-grup-guru-siswa.jpg" alt="Kebersamaan Guru dan Siswa" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Lingkungan & Kebersamaan</span><h3>Kebersamaan Guru dan Siswa</h3><p>Foto bersama guru dan siswa di halaman sekolah — senyum dan semangat keluarga besar SDN 1 Sakra.</p></div>
+      </article>
+      <article class="dok-card" data-cat="lingkungan">
+        <button type="button" class="dok-photo" data-caption="Ilustrasi Guru Menyapa Siswa — Ilustrasi guru menyapa siswa yang duduk melingkar di halaman sekolah." aria-label="Perbesar foto: Ilustrasi Guru Menyapa Siswa"><img src="assets/foto/18-ilustrasi-anime-guru-mikrofon.jpg" alt="Ilustrasi Guru Menyapa Siswa" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Lingkungan & Kebersamaan</span><h3>Ilustrasi Guru Menyapa Siswa</h3><p>Ilustrasi guru menyapa siswa yang duduk melingkar di halaman sekolah.</p></div>
+      </article>
+      <article class="dok-card" data-cat="lingkungan">
+        <button type="button" class="dok-photo" data-caption="Foto Bersama Guru — Guru-guru berbatik berfoto bersama di halaman sekolah setelah kegiatan." aria-label="Perbesar foto: Foto Bersama Guru"><img src="assets/foto/20-grup-guru-batik.jpg" alt="Foto Bersama Guru" loading="lazy"></button>
+        <div class="dok-body"><span class="tag">Lingkungan & Kebersamaan</span><h3>Foto Bersama Guru</h3><p>Guru-guru berbatik berfoto bersama di halaman sekolah setelah kegiatan.</p></div>
+      </article>
+      </div>
+      <p class="staff-empty" id="dokEmpty" hidden>Tidak ada foto pada kategori ini.</p>
+    </div>
+  </section>
+</main>
+
 <footer>
   <div class="wrap">
     <div class="foot-grid">
@@ -454,13 +728,13 @@
         Telp. (0376) 2991102 · sdnsatusakra@gmail.com · NPSN 50203026</p>
       </div>
       <div><h4>Jelajahi</h4>
-        <nav><a href="#profil">Profil Sekolah</a><a href="#program">Program &amp; Ekstrakurikuler</a><a href="#guru">Guru &amp; Staf</a><a href="#galeri">Galeri</a></nav></div>
+        <nav><a href="#profil">Profil Sekolah</a><a href="#program">Program &amp; Ekstrakurikuler</a><a href="#guru">Guru &amp; Staf</a><a href="#dokumentasi">Dokumentasi Kegiatan</a><a href="#galeri">Galeri</a></nav></div>
       <div><h4>Informasi</h4>
         <nav><a href="#pengumuman">Pengumuman</a><a href="#ppdb">PPDB / SPMB</a><a href="#faq">Tanya Jawab</a><a href="#kontak">Kontak</a></nav></div>
     </div>
     <div class="foot-bottom">
       <span>© 2026 SD Negeri 1 Sakra, Lombok Timur – NTB</span>
-      <span>Foto, pengumuman, dan berita masih contoh.</span>
+      <span>Foto dokumentasi asli sekolah · pengumuman masih contoh.</span>
     </div>
   </div>
 </footer>
@@ -476,6 +750,6 @@
   <figure><img id="lbImg" alt="Foto galeri sekolah"><figcaption id="lbCap"></figcaption></figure>
 </div>
 
-<script src="assets/script.js"></script>
+<script src="assets/script.js?v=2"></script>
 </body>
 </html>

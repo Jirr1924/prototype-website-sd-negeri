@@ -22,7 +22,7 @@ document.querySelectorAll('.tab').forEach(function(tab){
 
 // Lightbox galeri
 var lb=document.getElementById('lightbox'),lbImg=document.getElementById('lbImg'),lbCap=document.getElementById('lbCap');
-document.querySelectorAll('.gallery button').forEach(function(btn){
+document.querySelectorAll('.gallery button, .dok-photo').forEach(function(btn){
   btn.addEventListener('click',function(){
     var img=btn.querySelector('img');
     lbImg.src=img.src;lbImg.alt=img.alt;lbCap.textContent=btn.dataset.caption||'';
@@ -59,9 +59,9 @@ function applyStaffFilter(){
   staffCount.textContent='Menampilkan '+shown+' dari '+staffPeople.length+' orang';
   staffEmpty.hidden=shown>0;
 }
-document.querySelectorAll('.filter-chip').forEach(function(chip){
+document.querySelectorAll('.filter-chip:not(.dok-chip)').forEach(function(chip){
   chip.addEventListener('click',function(){
-    document.querySelectorAll('.filter-chip').forEach(function(c){c.setAttribute('aria-pressed','false')});
+    document.querySelectorAll('.filter-chip:not(.dok-chip)').forEach(function(c){c.setAttribute('aria-pressed','false')});
     chip.setAttribute('aria-pressed','true');
     staffFilter=chip.dataset.filter;
     applyStaffFilter();
@@ -69,3 +69,75 @@ document.querySelectorAll('.filter-chip').forEach(function(chip){
 });
 staffSearch.addEventListener('input',applyStaffFilter);
 
+
+// Halaman Dokumentasi Kegiatan (tampilan terpisah via #dokumentasi)
+// Klik tautan ditangani langsung di sini, tidak hanya mengandalkan
+// event hashchange — di dalam webview/iframe aplikasi, klik anchor
+// #dokumentasi bisa tidak memicu hashchange sehingga halaman tidak berpindah.
+var pageHome=document.getElementById('pageHome'),pageDok=document.getElementById('dokumentasi');
+function showDok(){
+  pageDok.hidden=false;
+  pageHome.hidden=true;
+  document.title='Dokumentasi Kegiatan — SD Negeri 1 Sakra';
+  // Lompat seketika ke atas (tanpa smooth) agar terasa benar-benar berpindah halaman
+  try{window.scrollTo({top:0,left:0,behavior:'instant'});}
+  catch(e){window.scrollTo(0,0);}
+}
+function showHome(){
+  pageDok.hidden=true;
+  pageHome.hidden=false;
+  document.title='SD Negeri 1 Sakra — Lombok Timur, NTB';
+}
+function setHash(hash){
+  try{history.pushState(null,'',hash);}
+  catch(e){try{location.hash=hash;}catch(e2){}}
+}
+function routePage(){
+  if(location.hash==='#dokumentasi'){showDok();}
+  else{
+    showHome();
+    if(location.hash&&location.hash.length>1){
+      var target=document.querySelector(location.hash);
+      if(target)setTimeout(function(){target.scrollIntoView();},0);
+    }
+  }
+}
+document.addEventListener('click',function(e){
+  var a=(e.target&&e.target.closest)?e.target.closest('a[href^="#"]'):null;
+  if(!a)return;
+  var hash=a.getAttribute('href');
+  if(hash==='#dokumentasi'){
+    e.preventDefault();
+    showDok();
+    setHash(hash);
+  }else if(hash&&hash.length>1){
+    var target=document.querySelector(hash);
+    if(target){
+      e.preventDefault();
+      showHome();
+      setHash(hash);
+      setTimeout(function(){target.scrollIntoView();},0);
+    }
+  }
+});
+window.addEventListener('hashchange',routePage);
+window.addEventListener('popstate',routePage);
+routePage();
+
+// Saringan kategori dokumentasi
+var dokCards=Array.prototype.slice.call(document.querySelectorAll('.dok-card')),
+    dokCount=document.getElementById('dokCount'),dokEmpty=document.getElementById('dokEmpty');
+document.querySelectorAll('.dok-chip').forEach(function(chip){
+  chip.addEventListener('click',function(){
+    document.querySelectorAll('.dok-chip').forEach(function(c){c.setAttribute('aria-pressed','false')});
+    chip.setAttribute('aria-pressed','true');
+    var f=chip.dataset.dokFilter,shown=0;
+    dokCards.forEach(function(card){
+      var visible=f==='semua'||card.dataset.cat===f;
+      card.hidden=!visible;
+      if(visible)shown++;
+    });
+    dokCount.textContent='Menampilkan '+shown+' foto dokumentasi';
+    dokEmpty.hidden=shown>0;
+  });
+});
